@@ -40,12 +40,12 @@ const YES_STAGES = [
     sub: "I knew you’d say yes 🥰",
   },
   {
-    img: "https://media.tenor.com/7r4xk5QzF1YAAAAj/bear-love.gif",
-    text: "So… tysm just decided to make this for you as a thank you for being a wonderful and fun friend i love being your freind and hope this lasts,Love💘",
+    img: "https://i.gifer.com/7r4xk5QzF1Y.gif",
+    text: "So… tysm just decided to make this for you as a thank you for being a wonderful and fun friend i love being your freind and hope this lasts,Love you💘",
     sub: "laughs😂, money💰, good vibes 😌",
   },
   {
-    img: "https://media.tenor.com/1eZKcY2nD6cAAAAj/bear-heart.gif",
+    img: "",
     text: "Happy Valentine’s Day 💕",
     sub: "I can’t wait to make more memories with you 🫶",
   },

@@ -1,11 +1,14 @@
+/* Global styles */
 body {
   margin: 0;
-  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  background: linear-gradient(135deg, #0d0d0d, #001f3f); /* black to deep blue */
   font-family: "Poppins", sans-serif;
+  color: #ffffff; /* default text white for contrast */
 }
 
+/* Container */
 .container {
-  min-height: 100svh; /* mobile-safe viewport */
+  min-height: 100vh; /* full viewport height */
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -14,6 +17,67 @@ body {
   padding: 20px;
   overflow: hidden;
 }
+
+/* GIF styling */
+.gif {
+  max-width: 300px;
+  width: 50%;
+  height: auto;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(0, 123, 255, 0.5); /* subtle glowing blue */
+}
+
+/* Headings */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #00aaff; /* blue glow */
+}
+
+/* Paragraph/subtext */
+p {
+  font-size: 1.2rem;
+  margin: 10px 0;
+  color: #cce6ff; /* lighter blue for subtext */
+}
+
+/* Buttons */
+button {
+  border: none;
+  border-radius: 50px;
+  padding: 14px 28px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s, box-shadow 0.3s;
+  margin: 10px;
+}
+
+/* Yes button */
+button.yes {
+  background: #00aaff; /* bright blue */
+  color: #0d0d0d; /* dark text */
+  box-shadow: 0 0 15px #00aaff;
+}
+
+button.yes:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px #00d4ff;
+}
+
+/* No button */
+button.no {
+  background: #111111; /* near black */
+  color: #00aaff; /* bright blue text */
+  box-shadow: 0 0 10px #00aaff;
+}
+
+button.no:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00d4ff;
+}
+
+/* Responsive design */
 @media (max-width: 600px) {
   h1 {
     font-size: 1.8rem;
