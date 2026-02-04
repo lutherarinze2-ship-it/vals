@@ -41,7 +41,7 @@ const YES_STAGES = [
   },
   {
     img: "https://media.tenor.com/7r4xk5QzF1YAAAAj/bear-love.gif",
-    text: "So… tysm just wanted to make this for you as a ty for being as wonderful as you are and i love being your freind💘",
+    text: "So… tysm just decided to make this for you as a thank you for being a wonderful and fun friend i love being your freind and hope this lasts,Love💘",
     sub: "laughs😂, money💰, good vibes 😌",
   },
   {
